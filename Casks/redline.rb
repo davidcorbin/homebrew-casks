@@ -1,6 +1,6 @@
 cask "redline" do
-  version "1.1.16"
-  sha256 "78e0ef391f8f3eaddf801c693fe12bbb09d4614679aacb0eab1934cca7fac327"
+  version "1.1.17"
+  sha256 "261ee4964d665199a952e09eb80de970158c38f3d7bf9831dacf81360377826a"
 
   url "https://software.davcor.co/redline/Redline-#{version}-macos-aarch64.dmg"
   name "Redline"
