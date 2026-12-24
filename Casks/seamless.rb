@@ -1,6 +1,6 @@
 cask "seamless" do
-  version "0.5.2"
-  sha256 "61ed151659a482da592ab6b9fea494894dd74d7257d0ef98bf518ed8823a8ddb"
+  version "0.6.0"
+  sha256 "41cd383c2b258e18d0041d10e4cedbe159d4e2f17f8e95f88a21c825b69e0354"
 
   url "https://software.davcor.co/seamless/Seamless-#{version}-arm64.zip"
   name "Seamless"
